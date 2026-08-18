@@ -1,0 +1,46 @@
+# =============================================================
+# TECHREEL AI — Backend Dependencies
+# All versions are pinned for reproducible builds.
+# Run: pip install -r requirements.txt
+# =============================================================
+
+# ── Web Framework ─────────────────────────────────────────────
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# ── Pydantic + Settings ───────────────────────────────────────
+pydantic==2.10.4
+pydantic-settings==2.7.0
+
+# ── Database ──────────────────────────────────────────────────
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+psycopg2-binary==2.9.10        # Alembic sync driver
+alembic==1.14.0
+pgvector==0.3.6
+
+# ── Authentication ────────────────────────────────────────────
+firebase-admin==6.6.0
+
+# ── ML (Phase 3 — installed now so requirements are complete) ─
+sentence-transformers==3.3.1
+scikit-learn==1.6.0
+numpy==2.2.0
+pandas==2.2.3
+
+# ── Logging ───────────────────────────────────────────────────
+structlog==24.4.0
+
+# ── Rate Limiting ─────────────────────────────────────────────
+slowapi==0.1.9
+
+# ── Testing ───────────────────────────────────────────────────
+pytest==8.3.4
+pytest-asyncio==0.24.0
+pytest-cov==6.0.0
+httpx==0.28.1
+anyio==4.7.0
+
+# ── Dev / Code Quality ────────────────────────────────────────
+ruff==0.9.0

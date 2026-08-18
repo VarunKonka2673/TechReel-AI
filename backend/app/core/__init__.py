@@ -1,0 +1,1 @@
+# TechReel AI — core package
